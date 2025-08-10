@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.itassetmanager">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ITAssetManager">
+
+        <!-- Launcher Activity -->
+        <activity
+            android:name=".Activities.FrontpageActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Activity -->
+        <activity android:name=".Activities.LoginActivity" android:exported="true" />
+        <activity android:name=".Activities.RegisterActivity" android:exported="true" />
+
+
+        <!-- Dashboards -->
+        <activity android:name=".Activities.AdminDashboardActivity" android:exported="true" />
+        <activity android:name=".Activities.UserDashboardActivity" android:exported="true" />
+
+        <!-- Admin Functionalities -->
+        <activity android:name=".Activities.AddAssetActivity" android:exported="true" />
+        <activity android:name=".Activities.AssignAssetActivity" android:exported="true" />
+        <activity android:name=".Activities.TransferAssetActivity" android:exported="true" />
+        <activity android:name=".Activities.DeleteAssetActivity" android:exported="true" />
+
+        <!-- User Functionalities -->
+        <activity android:name=".Activities.RequestAssetActivity" android:exported="true" />
+        <activity android:name=".Activities.ViewRequestsActivity" android:exported="true" />
+        <activity android:name=".Activities.ViewAssetsActivity" android:exported="true" />
+
+
+        <!-- (Optional) Remove unused or placeholder activity -->
+        <!-- <activity android:name=".MainActivity" android:exported="false" /> -->
+
+    </application>
+</manifest>

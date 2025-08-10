@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background Image -->
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/blurred_background4"
+        android:alpha="0.7" />
+
+    <!-- Foreground Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="32dp"
+        android:background="@android:color/transparent">
+
+        <!-- App Title -->
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="IT Asset Management"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Quote -->
+        <TextView
+            android:id="@+id/appQuote"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="“Track smart. Manage smarter.”"
+            android:textSize="16sp"
+            android:textColor="#333333"
+            android:layout_marginBottom="48dp"
+            android:textAlignment="center" />
+
+        <!-- Admin Button -->
+        <Button
+            android:id="@+id/btnAdmin"
+            android:layout_width="320dp"
+            android:layout_height="60dp"
+            android:text="Admin Login"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:background="@drawable/button_background"
+            android:layout_marginBottom="24dp"
+            android:elevation="0dp" />
+
+        <!-- User Button -->
+        <Button
+            android:id="@+id/btnUser"
+            android:layout_width="320dp"
+            android:layout_height="60dp"
+            android:text="User Login"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:background="@drawable/button_background"
+            android:elevation="0dp" />
+
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background image (optional blurred image) -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/blurred_background2"
+        android:scaleType="centerCrop"
+        android:alpha="0.7" />
+
+    <!-- Foreground content in ScrollView -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/userDashboardLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <!-- Optional: Section Heading -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User Dashboard"
+                android:textSize="24sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:layout_marginBottom="24dp" />
+
+            <Button
+                android:id="@+id/btnViewAssets"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="📦 View Available Assets"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnRequestAsset"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="📝 Request an Asset"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnViewRequests"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="📄 View My Requests"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="16dp" />
+
+            <Button
+                android:id="@+id/btnTransferAsset"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="🔁 Transfer Asset"
+                android:textSize="16sp"
+                android:textColor="#000000"
+                android:textStyle="bold"
+                android:background="@drawable/button_background"
+                android:layout_marginBottom="24dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
